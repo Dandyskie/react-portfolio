@@ -1,4 +1,4 @@
-import { Briefcase, Code, User } from "lucide-react";
+import { Briefcase, Code, User,  BookOpen } from "lucide-react";
 
 export const AboutSection = () => {
   return (
@@ -12,20 +12,17 @@ export const AboutSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              Passionate Web Developer & Tech Creator
+              Junior Frontend Developer & Webdev Enthusiast
             </h3>
 
             <p className="text-muted-foreground">
-              With over 5 years of experience in web development, I specialize
-              in creating responsive, accessible, and performant web
-              applications using modern technologies.
+              Hi visitor <span className="inline-block animate-wave">👋</span>, would you like to know more about me?. Please see below.
             </p>
 
             <p className="text-muted-foreground">
-              I'm passionate about creating elegant solutions to complex
-              problems, and I'm constantly learning new technologies and
-              techniques to stay at the forefront of the ever-evolving web
-              landscape.
+              Hi! I'm a design-slicer turned aspiring Front-End Developer 🚀 I love turning UI designs into smooth, responsive websites. 
+              When I’m not coding, I’m out capturing street vibes with my camera 🎞️📸 Always curious, always learning from new frameworks to new adventures. 
+              Let’s build something awesome together! 💻✨
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -35,10 +32,10 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href=""
+                href="https://www.instagram.com/dandyskiee"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
-                Download CV
+                Instagram
               </a>
             </div>
           </div>
@@ -75,14 +72,14 @@ export const AboutSection = () => {
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
-                  <Briefcase className="h-6 w-6 text-primary" />
+                  <BookOpen className="h-6 w-6 text-primary" />
                 </div>
 
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Project Management</h4>
+                  <h4 className="font-semibold text-lg">Learning</h4>
                   <p className="text-muted-foreground">
-                    Leading projects from conception to completion with agile
-                    methodologies.
+                    I like to learn something new and I like to try new things 
+                    as long as it gives me more experience.
                   </p>
                 </div>
               </div>

@@ -2,9 +2,11 @@ import {
   Instagram,
   Linkedin,
   Mail,
+  Github,
   MapPin,
   Phone,
   Send,
+  School,
   Twitch,
   Twitter,
 } from "lucide-react";
@@ -54,38 +56,44 @@ export const ContactSection = () => {
                   <Mail className="h-6 w-6 text-primary" />{" "}
                 </div>
                 <div>
-                  <h4 className="font-medium"> Email</h4>
-                  <a
-                    href="mailto:hello@gmail.com"
+                  <h4 className="font-semibold mt-3">
+                    <a
+                    href="mailto:dandyskie@gmail.com"
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    hello@gmail.com
+                    dandyskie@gmail.com
                   </a>
+                    </h4>
                 </div>
               </div>
               <div className="flex items-start space-x-4">
                 <div className="p-3 rounded-full bg-primary/10">
-                  <Phone className="h-6 w-6 text-primary" />{" "}
+                  <School className="h-6 w-6 text-primary" />{" "}
                 </div>
                 <div>
-                  <h4 className="font-medium"> Phone</h4>
-                  <a
-                    href="tel:+11234567890"
+                 <h4 className="font-semibold mt-3">
+                   <a
+                    href="https://www.instagram.com/smk.mutuharjo"
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    +1 (123) 456-7890
+                  SMK Muhammadiyah 1 SKH
                   </a>
+                 </h4>
                 </div>
               </div>
               <div className="flex items-start space-x-4">
                 <div className="p-3 rounded-full bg-primary/10">
                   <MapPin className="h-6 w-6 text-primary" />{" "}
                 </div>
-                <div>
-                  <h4 className="font-medium"> Location</h4>
-                  <a className="text-muted-foreground hover:text-primary transition-colors">
-                    Vancouver, BC, Canada
+               <div>
+                 <h4 className="font-semibold mt-3">
+                   <a
+                    href="https://www.instagram.com/smk.mutuharjo"
+                    className="text-muted-foreground hover:text-primary transition-colors"
+                  >
+                  Based in Surakarta City
                   </a>
+                 </h4>
                 </div>
               </div>
             </div>
@@ -93,17 +101,14 @@ export const ContactSection = () => {
             <div className="pt-8">
               <h4 className="font-medium mb-4"> Connect With Me</h4>
               <div className="flex space-x-4 justify-center">
-                <a href="#" target="_blank">
+                <a href="https://linkedin.com/in/dandy-rama-wiguna-3575ab370" target="_blank">
                   <Linkedin />
                 </a>
-                <a href="#" target="_blank">
-                  <Twitter />
+                <a href="https://github.com/Dandyskie" target="_blank">
+                  <Github />
                 </a>
-                <a href="#" target="_blank">
+                <a href="https://www.instagram.com/dandyskiee" target="_blank">
                   <Instagram />
-                </a>
-                <a href="#" target="_blank">
-                  <Twitch />
                 </a>
               </div>
             </div>
@@ -130,7 +135,7 @@ export const ContactSection = () => {
                   name="name"
                   required
                   className="w-full px-4 py-3 rounded-md border border-input bg-background focus:outline-hidden foucs:ring-2 focus:ring-primary"
-                  placeholder="Pedro Machado..."
+                  placeholder="Your Name..."
                 />
               </div>
 
@@ -148,7 +153,7 @@ export const ContactSection = () => {
                   name="email"
                   required
                   className="w-full px-4 py-3 rounded-md border border-input bg-background focus:outline-hidden foucs:ring-2 focus:ring-primary"
-                  placeholder="john@gmail.com"
+                  placeholder="youremail@gmail.com"
                 />
               </div>
 
